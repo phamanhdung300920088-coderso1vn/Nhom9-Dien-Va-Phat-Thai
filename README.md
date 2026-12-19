@@ -1,4 +1,4 @@
-# Nhóm 9 — Điện và Phát thải
+# Nhóm 9 — Điện và Phát thải CO2
 
 ## Đề tài và hai câu hỏi của nhóm cần hoàn thành:
 * Đề tài: Phân tích mối quan hệ giữa sản xuất/tiêu thụ điện và phát thải khí nhà kính.
