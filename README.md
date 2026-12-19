@@ -28,7 +28,8 @@
 
 ## Biểu đồ minh hoạ 
 * Câu 1:<img width="1000" height="500" alt="Figure_1" src="https://github.com/user-attachments/assets/648e20f7-b2a7-4bbd-bd76-5a251a1c3646"/>
-* Câu 2:<img width="3400" height="2400" alt="co-emissions-per-capita" src="https://github.com/user-attachments/assets/3eeb0b61-7918-4fb0-a126-20509971d95a" />
+* Câu 2:<img width="2000" height="1000" alt="co2_per_capita_vi" src="https://github.com/user-attachments/assets/5e59e984-b900-4616-8939-273be4905bce" />
+
 
 
 
