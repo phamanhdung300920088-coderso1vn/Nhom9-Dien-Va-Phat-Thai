@@ -28,7 +28,9 @@
 
 ## Biểu đồ minh hoạ 
 * Câu 1:<img width="1000" height="500" alt="Figure_1" src="https://github.com/user-attachments/assets/648e20f7-b2a7-4bbd-bd76-5a251a1c3646"/>
-* Câu 2:<img width="1000" height="500" alt="Figure_2" src="https://github.com/user-attachments/assets/cc8a5e96-c289-475e-8a4b-c8ebeeb7af5f"/>
+* Câu 2:<img width="3400" height="2400" alt="co-emissions-per-capita" src="https://github.com/user-attachments/assets/3eeb0b61-7918-4fb0-a126-20509971d95a" />
+
+
 
 ## Ai làm gì, có dùng AI ở đâu?
 * Phạm Anh Dũng ( leader, MSSV: 1249771): tạo nhóm hoàn thành phần README.md, add thành viên và tìm nguồn tài liệu gốc, kiểm tra lại toàn bộ file để nộp 
