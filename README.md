@@ -6,7 +6,7 @@
 * Câu hỏi 2: Mức phát thải trên mỗi đơn vị điện/đầu người khác nhau thế nào giữa [quốc gia/khu vực A] và [quốc gia/khu vực B]?
 
 ## Nguồn dữ liệu, ngày tải, giấy phép
-* Nguồn: Our World in Data — [tên bộ dữ liệu cụ thể]
+* Nguồn: Our World in Data — https://ourworldindata.org
 * Link: https://github.com/owid/owid-datasets
 * Ngày tải: 19/12/2026
 * Giấy phép: CC BY 4.0
