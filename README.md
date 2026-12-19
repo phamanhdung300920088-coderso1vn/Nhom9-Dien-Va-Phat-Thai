@@ -19,8 +19,7 @@
 
 ## Kết quả chính trong 3 câu
 1. [Câu 1]
-2. [Câu 2]
-3. [Câu 3]
+2. [Câu 2]: https://ourworldindata.org/grapher/co2-fossil-plus-land-use?country=~VNM
 
 ## Ai làm gì, có dùng AI ở đâu
 * Phạm Anh Dũng (`phamanhdung300920088-coderso1vn`): [phần việc]
