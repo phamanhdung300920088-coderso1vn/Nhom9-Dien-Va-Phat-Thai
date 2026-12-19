@@ -1,8 +1,10 @@
-# Nhóm 9 — Điện và Phát thải
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/d6df20ad-1c94-4529-8d93-21199ee8af88" /># Nhóm 9 — Điện và Phát thải
 
 ## Đề tài và hai câu hỏi của nhóm
 * Đề tài: Phân tích mối quan hệ giữa sản xuất/tiêu thụ điện và phát thải khí nhà kính.
-* Câu hỏi 1: Cơ cấu nguồn điện thay đổi ra sao trong giai đoạn [năm đầu]-[năm cuối]?
+* Câu hỏi 1: Cơ cấu nguồn điện thay đổi ra sao trong giai đoạn
+
+* 
 * Câu hỏi 2: Mức phát thải trên mỗi đơn vị điện/đầu người khác nhau thế nào giữa [quốc gia/khu vực A] và [quốc gia/khu vực B]?
 
 ## Nguồn dữ liệu, ngày tải, giấy phép
