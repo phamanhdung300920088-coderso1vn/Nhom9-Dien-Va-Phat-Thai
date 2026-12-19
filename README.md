@@ -34,7 +34,7 @@
 
 
 ## Ai làm gì, có dùng AI ở đâu?
-* Phạm Anh Dũng ( leader, MSSV: 1249771): tạo nhóm hoàn thành phần README.md, add thành viên và tìm nguồn tài liệu gốc, kiểm tra lại toàn bộ file để nộp. 
+* Phạm Anh Dũng ( leader, MSSV: 1249771): tạo nhóm hoàn thành phần README.md, add thành viên và tìm nguồn tài liệu gốc, kiểm tra lại toàn bộ file để nộp.
 * Nguyễn Hải Nam ( MSSV: 1251471): tìm hiểu câu số 1 ( tìm đường link dẫn, dán file và chỉnh sửa câu hỏi 1).
 * Nguyễn Hoa Liên ( MSSV: 1250871): rà soát xem biểu đồ đưa ra ý kiến sửa đổi.
 * Nguyễn Minh Quân ( MSSV: 004587): tổng kết file, kiếm tra lỗi sai của code và chỉnh sửa lại bài.
