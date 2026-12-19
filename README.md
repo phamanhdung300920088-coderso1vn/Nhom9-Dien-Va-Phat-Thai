@@ -1,4 +1,4 @@
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/d6df20ad-1c94-4529-8d93-21199ee8af88" /># Nhóm 9 — Điện và Phát thải
+# Nhóm 9 — Điện và Phát thải
 
 ## Đề tài và hai câu hỏi của nhóm
 * Đề tài: Phân tích mối quan hệ giữa sản xuất/tiêu thụ điện và phát thải khí nhà kính.
