@@ -21,8 +21,8 @@
 - Chạy lần lượt: `notebooks/01_lay_du_lieu.ipynb`, `notebooks/02_lam_sach.ipynb`, `notebooks/03_phan_tich.ipynb`
 
 ## Kết quả chính trong 3 câu
-1.
-![Uploading image.png…]()
+1.![Uploading image.png…]()
+
 
 2. [Câu 2]
 3. [Câu 3]
